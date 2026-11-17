@@ -2,35 +2,35 @@
   "actions": [
     {
       "boxId": "3",
-      "evidence": "315 days listed; 214 days no action; Boosted but still unsold; Needs title/description; Already discounted",
+      "evidence": "316 days listed; 215 days no action; Boosted but still unsold; Needs title/description; Already discounted",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box 3: britannica micropaedia in Garage"
     },
     {
       "boxId": "UNKNOWN102",
-      "evidence": "613 days listed; 613 days no action; No boost note; Needs title/description",
+      "evidence": "614 days listed; 614 days no action; No boost note; Needs title/description",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box UNKNOWN102: hdmi transmitter"
     },
     {
       "boxId": "593",
-      "evidence": "272 days listed; Boosted but still unsold; Needs title/description; Already discounted",
+      "evidence": "273 days listed; Boosted but still unsold; Needs title/description; Already discounted",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box 593: 582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo"
     },
     {
       "boxId": "407",
-      "evidence": "467 days listed; 467 days no action; No boost note",
+      "evidence": "468 days listed; 468 days no action; No boost note",
       "reason": "Refresh listing creative, then test a small boost.",
       "severity": "high",
       "title": "Box 407: LLDAILY moccha metal 4 chairs x2 (but dark gold color)"
     },
     {
       "boxId": "419",
-      "evidence": "472 days listed; 472 days no action; No boost note",
+      "evidence": "473 days listed; 473 days no action; No boost note",
       "reason": "Refresh listing creative, then test a small boost.",
       "severity": "high",
       "title": "Box 419: table outdoor HPDE x2"
@@ -56,71 +56,71 @@
       "value": "110"
     },
     {
-      "detail": "40 snapshots today",
+      "detail": "0 snapshots today",
       "label": "Dashboard health",
-      "severity": "bad",
-      "value": "BAD"
+      "severity": "watch",
+      "value": "UNKNOWN"
     }
   ],
-  "generatedAt": "2026-11-16T23:31:04-05:00",
+  "generatedAt": "2026-11-17T00:01:23-05:00",
   "headline": "Lucy would work box 3 first.",
-  "publishedAt": "2026-11-16T23:31:04-05:00",
+  "publishedAt": "2026-11-17T00:01:23-05:00",
   "schemaVersion": 1,
   "sections": [
     {
       "items": [
         {
           "boxId": "3",
-          "detail": "britannica micropaedia in Garage | Fix listing | score 80 | 315 days listed, 214 days no action, Boosted but still unsold, Needs title/description, Already discounted",
+          "detail": "britannica micropaedia in Garage | Fix listing | score 80 | 316 days listed, 215 days no action, Boosted but still unsold, Needs title/description, Already discounted",
           "label": "Box 3",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
           "boxId": "UNKNOWN102",
-          "detail": "hdmi transmitter | Fix listing | score 76 | 613 days listed, 613 days no action, No boost note, Needs title/description",
+          "detail": "hdmi transmitter | Fix listing | score 76 | 614 days listed, 614 days no action, No boost note, Needs title/description",
           "label": "Box UNKNOWN102",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
           "boxId": "593",
-          "detail": "582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo | Fix listing | score 70 | 272 days listed, Boosted but still unsold, Needs title/description, Already discounted",
+          "detail": "582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo | Fix listing | score 70 | 273 days listed, Boosted but still unsold, Needs title/description, Already discounted",
           "label": "Box 593",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
           "boxId": "407",
-          "detail": "LLDAILY moccha metal 4 chairs x2 (but dark gold color) | Creative refresh | score 60 | 467 days listed, 467 days no action, No boost note",
+          "detail": "LLDAILY moccha metal 4 chairs x2 (but dark gold color) | Creative refresh | score 60 | 468 days listed, 468 days no action, No boost note",
           "label": "Box 407",
           "severity": "bad",
           "value": "Refresh listing creative, then test a small boost."
         },
         {
           "boxId": "419",
-          "detail": "table outdoor HPDE x2 | Creative refresh | score 60 | 472 days listed, 472 days no action, No boost note",
+          "detail": "table outdoor HPDE x2 | Creative refresh | score 60 | 473 days listed, 473 days no action, No boost note",
           "label": "Box 419",
           "severity": "bad",
           "value": "Refresh listing creative, then test a small boost."
         },
         {
           "boxId": "520",
-          "detail": "(1 box) Tangkula Acacia Wood Picnic Table, 4-Person Outdoor Rectangular Table | Creative refresh | score 60 | 334 days listed, 334 days no action, No boost note",
+          "detail": "(1 box) Tangkula Acacia Wood Picnic Table, 4-Person Outdoor Rectangular Table | Creative refresh | score 60 | 335 days listed, 335 days no action, No boost note",
           "label": "Box 520",
           "severity": "bad",
           "value": "Refresh listing creative, then test a small boost."
         },
         {
           "boxId": "546",
-          "detail": "TET Lifepo4 Battery, BCI Group 140R Start and Stop Car Battery | Creative refresh | score 60 | 285 days listed, 285 days no action, No boost note",
+          "detail": "TET Lifepo4 Battery, BCI Group 140R Start and Stop Car Battery | Creative refresh | score 60 | 286 days listed, 286 days no action, No boost note",
           "label": "Box 546",
           "severity": "bad",
           "value": "Refresh listing creative, then test a small boost."
         },
         {
           "boxId": "542",
-          "detail": "NEW Patio Picnic Table Bench Set, 6-Person Acacia Wood Outdoor Dining | Channel shift | score 56 | 308 days listed, 162 days no action, Boosted but still unsold",
+          "detail": "NEW Patio Picnic Table Bench Set, 6-Person Acacia Wood Outdoor Dining | Channel shift | score 56 | 309 days listed, 163 days no action, Boosted but still unsold",
           "label": "Box 542",
           "severity": "bad",
           "value": "Stop repeating the same ad. Change angle, price, and channel."
@@ -180,19 +180,13 @@
     {
       "items": [
         {
-          "detail": "1.3 GB mirrored, /srv/seller-dashboard-backup",
-          "label": "NVMe backup mirror",
-          "severity": "bad",
-          "value": "bad - 33208 min old"
-        },
-        {
-          "detail": "594.4 MB, 29 retained",
-          "label": "Database backups",
+          "detail": "0 snapshots reviewed.",
+          "label": "Health journal",
           "severity": "watch",
-          "value": "warn - 33147 min old"
+          "value": "No health journal entries yet."
         }
       ],
-      "summary": "needs attention",
+      "summary": "no journal entries yet",
       "title": "Dashboard health"
     },
     {
@@ -227,7 +221,7 @@
     }
   ],
   "source": {
-    "healthDate": "2026-11-16",
+    "healthDate": "2026-11-17",
     "kind": "lucy-analyst",
     "liveCount": 216,
     "publishedBy": "lucy-analyst",
@@ -235,5 +229,5 @@
     "soldCount": 390
   },
   "status": "bad",
-  "summary": "216 live items across Apparel: 101, HVAC: 17, Units: 98. 110 quick wins. dashboard health: needs attention."
+  "summary": "216 live items across Apparel: 101, HVAC: 17, Units: 98. 110 quick wins. dashboard health: no journal entries yet."
 }
