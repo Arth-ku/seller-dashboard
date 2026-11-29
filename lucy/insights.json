@@ -56,15 +56,15 @@
       "value": "117"
     },
     {
-      "detail": "209 snapshots today",
+      "detail": "211 snapshots today",
       "label": "Dashboard health",
       "severity": "watch",
       "value": "OK"
     }
   ],
-  "generatedAt": "2026-11-29T15:57:20-05:00",
+  "generatedAt": "2026-11-29T16:27:21-05:00",
   "headline": "Lucy would work box 3 first.",
-  "publishedAt": "2026-11-29T15:57:20-05:00",
+  "publishedAt": "2026-11-29T16:27:21-05:00",
   "schemaVersion": 1,
   "sections": [
     {
