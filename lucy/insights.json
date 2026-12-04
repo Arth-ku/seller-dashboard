@@ -2,43 +2,43 @@
   "actions": [
     {
       "boxId": "3",
-      "evidence": "332 days listed; 231 days no action; Boosted but still unsold; Needs title/description; Already discounted",
+      "evidence": "333 days listed; 232 days no action; Boosted but still unsold; Needs title/description; Already discounted",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box 3: britannica micropaedia in Garage"
     },
     {
       "boxId": "UNKNOWN102",
-      "evidence": "630 days listed; 630 days no action; No boost note; Needs title/description",
+      "evidence": "631 days listed; 631 days no action; No boost note; Needs title/description",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box UNKNOWN102: hdmi transmitter"
     },
     {
       "boxId": "593",
-      "evidence": "289 days listed; Boosted but still unsold; Needs title/description; Already discounted",
+      "evidence": "290 days listed; Boosted but still unsold; Needs title/description; Already discounted",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box 593: 582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo"
     },
     {
+      "boxId": "681",
+      "evidence": "150 days listed; Boosted but still unsold; Needs title/description; Already discounted",
+      "reason": "Improve title/description before boosting or relisting.",
+      "severity": "high",
+      "title": "Box 681: (loc tent) HAPPYGRILL 5 Pieces PE Rattan Patio Conversation Set, Wicker Chairs with Square Coffee Table, Ottomans & Soft Cushions, Outdoor Furniture Set with Solid Acacia Wood Frame for Porch, Balcony & Poolside"
+    },
+    {
       "boxId": "407",
-      "evidence": "484 days listed; 484 days no action; No boost note",
+      "evidence": "485 days listed; 485 days no action; No boost note",
       "reason": "Refresh listing creative, then test a small boost.",
       "severity": "high",
       "title": "Box 407: LLDAILY moccha metal 4 chairs x2 (but dark gold color)"
-    },
-    {
-      "boxId": "419",
-      "evidence": "489 days listed; 489 days no action; No boost note",
-      "reason": "Refresh listing creative, then test a small boost.",
-      "severity": "high",
-      "title": "Box 419: table outdoor HPDE x2"
     }
   ],
   "cards": [
     {
-      "detail": "8 critical, 21 watch, 132 prep",
+      "detail": "9 critical, 22 watch, 132 prep",
       "label": "Live items",
       "severity": "bad",
       "value": "220"
@@ -53,77 +53,77 @@
       "detail": "Launch, content, price, and refresh moves Lucy can see now",
       "label": "Quick wins",
       "severity": "watch",
-      "value": "116"
+      "value": "117"
     },
     {
-      "detail": "93 snapshots today",
+      "detail": "0 snapshots today",
       "label": "Dashboard health",
-      "severity": "ok",
-      "value": "OK"
+      "severity": "watch",
+      "value": "UNKNOWN"
     }
   ],
-  "generatedAt": "2026-12-03T23:34:51-05:00",
+  "generatedAt": "2026-12-04T00:04:55-05:00",
   "headline": "Lucy would work box 3 first.",
-  "publishedAt": "2026-12-03T23:34:51-05:00",
+  "publishedAt": "2026-12-04T00:04:55-05:00",
   "schemaVersion": 1,
   "sections": [
     {
       "items": [
         {
           "boxId": "3",
-          "detail": "britannica micropaedia in Garage | Fix listing | score 80 | 332 days listed, 231 days no action, Boosted but still unsold, Needs title/description, Already discounted",
+          "detail": "britannica micropaedia in Garage | Fix listing | score 80 | 333 days listed, 232 days no action, Boosted but still unsold, Needs title/description, Already discounted",
           "label": "Box 3",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
           "boxId": "UNKNOWN102",
-          "detail": "hdmi transmitter | Fix listing | score 76 | 630 days listed, 630 days no action, No boost note, Needs title/description",
+          "detail": "hdmi transmitter | Fix listing | score 76 | 631 days listed, 631 days no action, No boost note, Needs title/description",
           "label": "Box UNKNOWN102",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
           "boxId": "593",
-          "detail": "582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo | Fix listing | score 70 | 289 days listed, Boosted but still unsold, Needs title/description, Already discounted",
+          "detail": "582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo | Fix listing | score 70 | 290 days listed, Boosted but still unsold, Needs title/description, Already discounted",
           "label": "Box 593",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
+          "boxId": "681",
+          "detail": "(loc tent) HAPPYGRILL 5 Pieces PE Rattan Patio Conversation Set, Wicker Chairs with Square Coffee Table, Ottomans & Soft Cushions, Outdoor Furniture Set with Solid Acacia Wood Frame for Porch, Balcony & Poolside | Fix listing | score 61 | 150 days listed, Boosted but still unsold, Needs title/description, Already discounted",
+          "label": "Box 681",
+          "severity": "bad",
+          "value": "Improve title/description before boosting or relisting."
+        },
+        {
           "boxId": "407",
-          "detail": "LLDAILY moccha metal 4 chairs x2 (but dark gold color) | Creative refresh | score 60 | 484 days listed, 484 days no action, No boost note",
+          "detail": "LLDAILY moccha metal 4 chairs x2 (but dark gold color) | Creative refresh | score 60 | 485 days listed, 485 days no action, No boost note",
           "label": "Box 407",
           "severity": "bad",
           "value": "Refresh listing creative, then test a small boost."
         },
         {
           "boxId": "419",
-          "detail": "table outdoor HPDE x2 | Creative refresh | score 60 | 489 days listed, 489 days no action, No boost note",
+          "detail": "table outdoor HPDE x2 | Creative refresh | score 60 | 490 days listed, 490 days no action, No boost note",
           "label": "Box 419",
           "severity": "bad",
           "value": "Refresh listing creative, then test a small boost."
         },
         {
           "boxId": "520",
-          "detail": "(1 box) Tangkula Acacia Wood Picnic Table, 4-Person Outdoor Rectangular Table | Creative refresh | score 60 | 351 days listed, 351 days no action, No boost note",
+          "detail": "(1 box) Tangkula Acacia Wood Picnic Table, 4-Person Outdoor Rectangular Table | Creative refresh | score 60 | 352 days listed, 352 days no action, No boost note",
           "label": "Box 520",
           "severity": "bad",
           "value": "Refresh listing creative, then test a small boost."
         },
         {
           "boxId": "546",
-          "detail": "TET Lifepo4 Battery, BCI Group 140R Start and Stop Car Battery | Creative refresh | score 60 | 302 days listed, 302 days no action, No boost note",
+          "detail": "TET Lifepo4 Battery, BCI Group 140R Start and Stop Car Battery | Creative refresh | score 60 | 303 days listed, 303 days no action, No boost note",
           "label": "Box 546",
           "severity": "bad",
           "value": "Refresh listing creative, then test a small boost."
-        },
-        {
-          "boxId": "542",
-          "detail": "NEW Patio Picnic Table Bench Set, 6-Person Acacia Wood Outdoor Dining | Channel shift | score 56 | 325 days listed, 179 days no action, Boosted but still unsold",
-          "label": "Box 542",
-          "severity": "bad",
-          "value": "Stop repeating the same ad. Change angle, price, and channel."
         }
       ],
       "summary": "Top live inventory ranked by marketing stage, listing age, price/content readiness, boost signals, and idle time.",
@@ -153,6 +153,13 @@
           "value": "Write a stronger title/description before paying for ads."
         },
         {
+          "boxId": "681",
+          "detail": "(loc tent) HAPPYGRILL 5 Pieces PE Rattan Patio Conversation Set, Wicker Chairs with Square Coffee Table, Ottomans & Soft Cushions, Outdoor Furniture Set with Solid Acacia Wood Frame for Porch, Balcony & Poolside",
+          "label": "Box 681",
+          "severity": "watch",
+          "value": "Write a stronger title/description before paying for ads."
+        },
+        {
           "boxId": "407",
           "detail": "LLDAILY moccha metal 4 chairs x2 (but dark gold color)",
           "label": "Box 407",
@@ -165,13 +172,6 @@
           "label": "Box 419",
           "severity": "watch",
           "value": "Refresh creative, then try a small 3-day boost."
-        },
-        {
-          "boxId": "520",
-          "detail": "(1 box) Tangkula Acacia Wood Picnic Table, 4-Person Outdoor Rectangular Table",
-          "label": "Box 520",
-          "severity": "watch",
-          "value": "Refresh creative, then try a small 3-day boost."
         }
       ],
       "summary": "Small actions likely to improve listing quality or attention before spending more ad money.",
@@ -180,13 +180,13 @@
     {
       "items": [
         {
-          "detail": "93 snapshots reviewed.",
+          "detail": "0 snapshots reviewed.",
           "label": "Health journal",
-          "severity": "ok",
-          "value": "No dashboard health problems in today's journal."
+          "severity": "watch",
+          "value": "No health journal entries yet."
         }
       ],
-      "summary": "all ok",
+      "summary": "no journal entries yet",
       "title": "Dashboard health"
     },
     {
@@ -221,7 +221,7 @@
     }
   ],
   "source": {
-    "healthDate": "2026-12-03",
+    "healthDate": "2026-12-04",
     "kind": "lucy-analyst",
     "liveCount": 220,
     "publishedBy": "lucy-analyst",
@@ -229,5 +229,5 @@
     "soldCount": 399
   },
   "status": "bad",
-  "summary": "220 live items across Apparel: 101, HVAC: 16, Units: 103. 116 quick wins. dashboard health: all ok."
+  "summary": "220 live items across Apparel: 101, HVAC: 16, Units: 103. 117 quick wins. dashboard health: no journal entries yet."
 }
