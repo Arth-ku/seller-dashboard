@@ -41,7 +41,7 @@
       "detail": "9 critical, 22 watch, 132 prep",
       "label": "Live items",
       "severity": "bad",
-      "value": "224"
+      "value": "223"
     },
     {
       "detail": "Box 3",
@@ -56,15 +56,15 @@
       "value": "118"
     },
     {
-      "detail": "64 snapshots today",
+      "detail": "66 snapshots today",
       "label": "Dashboard health",
       "severity": "ok",
       "value": "OK"
     }
   ],
-  "generatedAt": "2026-12-04T16:10:45-05:00",
+  "generatedAt": "2026-12-04T16:40:51-05:00",
   "headline": "Lucy would work box 3 first.",
-  "publishedAt": "2026-12-04T16:10:45-05:00",
+  "publishedAt": "2026-12-04T16:40:51-05:00",
   "schemaVersion": 1,
   "sections": [
     {
@@ -180,7 +180,7 @@
     {
       "items": [
         {
-          "detail": "64 snapshots reviewed.",
+          "detail": "66 snapshots reviewed.",
           "label": "Health journal",
           "severity": "ok",
           "value": "No dashboard health problems in today's journal."
@@ -195,7 +195,7 @@
           "detail": "Use this when deciding where to refresh similar live inventory.",
           "label": "Facebook",
           "severity": "ok",
-          "value": "331 sold / $70962"
+          "value": "332 sold / $71162"
         },
         {
           "detail": "Use this when deciding where to refresh similar live inventory.",
@@ -223,11 +223,11 @@
   "source": {
     "healthDate": "2026-12-04",
     "kind": "lucy-analyst",
-    "liveCount": 224,
+    "liveCount": 223,
     "publishedBy": "lucy-analyst",
     "rowCount": 623,
-    "soldCount": 399
+    "soldCount": 400
   },
   "status": "bad",
-  "summary": "224 live items across Apparel: 101, HVAC: 16, Units: 107. 118 quick wins. dashboard health: all ok."
+  "summary": "223 live items across Apparel: 101, HVAC: 16, Units: 106. 118 quick wins. dashboard health: all ok."
 }
