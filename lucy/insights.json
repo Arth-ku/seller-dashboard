@@ -2,46 +2,46 @@
   "actions": [
     {
       "boxId": "3",
-      "evidence": "335 days listed; 234 days no action; Boosted but still unsold; Needs title/description; Already discounted",
+      "evidence": "336 days listed; 235 days no action; Boosted but still unsold; Needs title/description; Already discounted",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box 3: britannica micropaedia in Garage"
     },
     {
       "boxId": "UNKNOWN102",
-      "evidence": "633 days listed; 633 days no action; No boost note; Needs title/description",
+      "evidence": "634 days listed; 634 days no action; No boost note; Needs title/description",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box UNKNOWN102: hdmi transmitter"
     },
     {
       "boxId": "593",
-      "evidence": "292 days listed; Boosted but still unsold; Needs title/description; Already discounted",
+      "evidence": "293 days listed; Boosted but still unsold; Needs title/description; Already discounted",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box 593: 582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo"
     },
     {
+      "boxId": "860",
+      "evidence": "210 days listed; Boosted but still unsold; Needs title/description; Already discounted",
+      "reason": "Improve title/description before boosting or relisting.",
+      "severity": "high",
+      "title": "Box 860: COSTWAY Countertop Reverse Osmosis Water Filter, WYN-ROZ902"
+    },
+    {
       "boxId": "681",
-      "evidence": "152 days listed; Boosted but still unsold; Needs title/description; Already discounted",
+      "evidence": "153 days listed; Boosted but still unsold; Needs title/description; Already discounted",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box 681: (loc tent) HAPPYGRILL 5 Pieces PE Rattan Patio Conversation Set, Wicker Chairs with Square Coffee Table, Ottomans & Soft Cushions, Outdoor Furniture Set with Solid Acacia Wood Frame for Porch, Balcony & Poolside"
-    },
-    {
-      "boxId": "407",
-      "evidence": "487 days listed; 487 days no action; No boost note",
-      "reason": "Refresh listing creative, then test a small boost.",
-      "severity": "high",
-      "title": "Box 407: LLDAILY moccha metal 4 chairs x2 (but dark gold color)"
     }
   ],
   "cards": [
     {
-      "detail": "9 critical, 24 watch, 132 prep",
+      "detail": "10 critical, 24 watch, 132 prep",
       "label": "Live items",
       "severity": "bad",
-      "value": "223"
+      "value": "224"
     },
     {
       "detail": "Box 3",
@@ -53,75 +53,75 @@
       "detail": "Launch, content, price, and refresh moves Lucy can see now",
       "label": "Quick wins",
       "severity": "watch",
-      "value": "120"
+      "value": "121"
     },
     {
-      "detail": "53 snapshots today",
+      "detail": "1 snapshots today",
       "label": "Dashboard health",
-      "severity": "ok",
-      "value": "OK"
+      "severity": "bad",
+      "value": "BAD"
     }
   ],
-  "generatedAt": "2026-12-06T13:27:21-05:00",
+  "generatedAt": "2026-12-07T11:34:14-05:00",
   "headline": "Lucy would work box 3 first.",
-  "publishedAt": "2026-12-06T13:27:21-05:00",
+  "publishedAt": "2026-12-07T11:34:14-05:00",
   "schemaVersion": 1,
   "sections": [
     {
       "items": [
         {
           "boxId": "3",
-          "detail": "britannica micropaedia in Garage | Fix listing | score 80 | 335 days listed, 234 days no action, Boosted but still unsold, Needs title/description, Already discounted",
+          "detail": "britannica micropaedia in Garage | Fix listing | score 80 | 336 days listed, 235 days no action, Boosted but still unsold, Needs title/description, Already discounted",
           "label": "Box 3",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
           "boxId": "UNKNOWN102",
-          "detail": "hdmi transmitter | Fix listing | score 76 | 633 days listed, 633 days no action, No boost note, Needs title/description",
+          "detail": "hdmi transmitter | Fix listing | score 76 | 634 days listed, 634 days no action, No boost note, Needs title/description",
           "label": "Box UNKNOWN102",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
           "boxId": "593",
-          "detail": "582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo | Fix listing | score 70 | 292 days listed, Boosted but still unsold, Needs title/description, Already discounted",
+          "detail": "582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo | Fix listing | score 70 | 293 days listed, Boosted but still unsold, Needs title/description, Already discounted",
           "label": "Box 593",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
+          "boxId": "860",
+          "detail": "COSTWAY Countertop Reverse Osmosis Water Filter, WYN-ROZ902 | Fix listing | score 70 | 210 days listed, Boosted but still unsold, Needs title/description, Already discounted",
+          "label": "Box 860",
+          "severity": "bad",
+          "value": "Improve title/description before boosting or relisting."
+        },
+        {
           "boxId": "681",
-          "detail": "(loc tent) HAPPYGRILL 5 Pieces PE Rattan Patio Conversation Set, Wicker Chairs with Square Coffee Table, Ottomans & Soft Cushions, Outdoor Furniture Set with Solid Acacia Wood Frame for Porch, Balcony & Poolside | Fix listing | score 61 | 152 days listed, Boosted but still unsold, Needs title/description, Already discounted",
+          "detail": "(loc tent) HAPPYGRILL 5 Pieces PE Rattan Patio Conversation Set, Wicker Chairs with Square Coffee Table, Ottomans & Soft Cushions, Outdoor Furniture Set with Solid Acacia Wood Frame for Porch, Balcony & Poolside | Fix listing | score 61 | 153 days listed, Boosted but still unsold, Needs title/description, Already discounted",
           "label": "Box 681",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
           "boxId": "407",
-          "detail": "LLDAILY moccha metal 4 chairs x2 (but dark gold color) | Creative refresh | score 60 | 487 days listed, 487 days no action, No boost note",
+          "detail": "LLDAILY moccha metal 4 chairs x2 (but dark gold color) | Creative refresh | score 60 | 488 days listed, 488 days no action, No boost note",
           "label": "Box 407",
           "severity": "bad",
           "value": "Refresh listing creative, then test a small boost."
         },
         {
           "boxId": "419",
-          "detail": "table outdoor HPDE x2 | Creative refresh | score 60 | 492 days listed, 492 days no action, No boost note",
+          "detail": "table outdoor HPDE x2 | Creative refresh | score 60 | 493 days listed, 493 days no action, No boost note",
           "label": "Box 419",
           "severity": "bad",
           "value": "Refresh listing creative, then test a small boost."
         },
         {
           "boxId": "520",
-          "detail": "(1 box) Tangkula Acacia Wood Picnic Table, 4-Person Outdoor Rectangular Table | Creative refresh | score 60 | 354 days listed, 354 days no action, No boost note",
+          "detail": "(1 box) Tangkula Acacia Wood Picnic Table, 4-Person Outdoor Rectangular Table | Creative refresh | score 60 | 355 days listed, 355 days no action, No boost note",
           "label": "Box 520",
-          "severity": "bad",
-          "value": "Refresh listing creative, then test a small boost."
-        },
-        {
-          "boxId": "546",
-          "detail": "TET Lifepo4 Battery, BCI Group 140R Start and Stop Car Battery | Creative refresh | score 60 | 305 days listed, 305 days no action, No boost note",
-          "label": "Box 546",
           "severity": "bad",
           "value": "Refresh listing creative, then test a small boost."
         }
@@ -153,6 +153,13 @@
           "value": "Write a stronger title/description before paying for ads."
         },
         {
+          "boxId": "860",
+          "detail": "COSTWAY Countertop Reverse Osmosis Water Filter, WYN-ROZ902",
+          "label": "Box 860",
+          "severity": "watch",
+          "value": "Write a stronger title/description before paying for ads."
+        },
+        {
           "boxId": "681",
           "detail": "(loc tent) HAPPYGRILL 5 Pieces PE Rattan Patio Conversation Set, Wicker Chairs with Square Coffee Table, Ottomans & Soft Cushions, Outdoor Furniture Set with Solid Acacia Wood Frame for Porch, Balcony & Poolside",
           "label": "Box 681",
@@ -165,13 +172,6 @@
           "label": "Box 407",
           "severity": "watch",
           "value": "Refresh creative, then try a small 3-day boost."
-        },
-        {
-          "boxId": "419",
-          "detail": "table outdoor HPDE x2",
-          "label": "Box 419",
-          "severity": "watch",
-          "value": "Refresh creative, then try a small 3-day boost."
         }
       ],
       "summary": "Small actions likely to improve listing quality or attention before spending more ad money.",
@@ -180,13 +180,19 @@
     {
       "items": [
         {
-          "detail": "53 snapshots reviewed.",
-          "label": "Health journal",
-          "severity": "ok",
-          "value": "No dashboard health problems in today's journal."
+          "detail": "1.8 GB mirrored, /srv/seller-dashboard-backup",
+          "label": "NVMe backup mirror",
+          "severity": "bad",
+          "value": "bad - 1320 min old"
+        },
+        {
+          "detail": "926.4 MB, 8 retained",
+          "label": "Database backups",
+          "severity": "watch",
+          "value": "warn - 1320 min old"
         }
       ],
-      "summary": "all ok",
+      "summary": "needs attention",
       "title": "Dashboard health"
     },
     {
@@ -221,13 +227,13 @@
     }
   ],
   "source": {
-    "healthDate": "2026-12-06",
+    "healthDate": "2026-12-07",
     "kind": "lucy-analyst",
-    "liveCount": 223,
+    "liveCount": 224,
     "publishedBy": "lucy-analyst",
-    "rowCount": 623,
+    "rowCount": 624,
     "soldCount": 400
   },
   "status": "bad",
-  "summary": "223 live items across Apparel: 101, HVAC: 16, Units: 106. 120 quick wins. dashboard health: all ok."
+  "summary": "224 live items across Apparel: 101, HVAC: 16, Units: 107. 121 quick wins. dashboard health: needs attention."
 }
