@@ -41,7 +41,7 @@
       "detail": "9 critical, 26 watch, 132 prep",
       "label": "Live items",
       "severity": "bad",
-      "value": "225"
+      "value": "226"
     },
     {
       "detail": "Box 3",
@@ -56,15 +56,15 @@
       "value": "122"
     },
     {
-      "detail": "5 snapshots today",
+      "detail": "7 snapshots today",
       "label": "Dashboard health",
       "severity": "watch",
       "value": "OK"
     }
   ],
-  "generatedAt": "2026-12-07T12:34:34-05:00",
+  "generatedAt": "2026-12-07T13:04:46-05:00",
   "headline": "Lucy would work box 3 first.",
-  "publishedAt": "2026-12-07T12:34:34-05:00",
+  "publishedAt": "2026-12-07T13:04:46-05:00",
   "schemaVersion": 1,
   "sections": [
     {
@@ -229,11 +229,11 @@
   "source": {
     "healthDate": "2026-12-07",
     "kind": "lucy-analyst",
-    "liveCount": 225,
+    "liveCount": 226,
     "publishedBy": "lucy-analyst",
-    "rowCount": 625,
+    "rowCount": 626,
     "soldCount": 400
   },
   "status": "bad",
-  "summary": "225 live items across Apparel: 101, HVAC: 16, Units: 108. 122 quick wins. dashboard health: needs attention."
+  "summary": "226 live items across Apparel: 101, HVAC: 16, Units: 109. 122 quick wins. dashboard health: needs attention."
 }
