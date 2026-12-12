@@ -38,10 +38,10 @@
   ],
   "cards": [
     {
-      "detail": "16 critical, 19 watch, 133 prep",
+      "detail": "16 critical, 19 watch, 135 prep",
       "label": "Live items",
       "severity": "bad",
-      "value": "229"
+      "value": "231"
     },
     {
       "detail": "Box 3",
@@ -53,18 +53,18 @@
       "detail": "Launch, content, price, and refresh moves Lucy can see now",
       "label": "Quick wins",
       "severity": "watch",
-      "value": "123"
+      "value": "125"
     },
     {
-      "detail": "57 snapshots today",
+      "detail": "59 snapshots today",
       "label": "Dashboard health",
       "severity": "ok",
       "value": "OK"
     }
   ],
-  "generatedAt": "2026-12-12T14:27:02-05:00",
+  "generatedAt": "2026-12-12T14:57:05-05:00",
   "headline": "Lucy would work box 3 first.",
-  "publishedAt": "2026-12-12T14:27:02-05:00",
+  "publishedAt": "2026-12-12T14:57:05-05:00",
   "schemaVersion": 1,
   "sections": [
     {
@@ -180,7 +180,7 @@
     {
       "items": [
         {
-          "detail": "57 snapshots reviewed.",
+          "detail": "59 snapshots reviewed.",
           "label": "Health journal",
           "severity": "ok",
           "value": "No dashboard health problems in today's journal."
@@ -223,11 +223,11 @@
   "source": {
     "healthDate": "2026-12-12",
     "kind": "lucy-analyst",
-    "liveCount": 229,
+    "liveCount": 231,
     "publishedBy": "lucy-analyst",
-    "rowCount": 629,
+    "rowCount": 631,
     "soldCount": 400
   },
   "status": "bad",
-  "summary": "229 live items across Apparel: 101, HVAC: 16, Units: 112. 123 quick wins. dashboard health: all ok."
+  "summary": "231 live items across Apparel: 101, HVAC: 16, Units: 114. 125 quick wins. dashboard health: all ok."
 }
