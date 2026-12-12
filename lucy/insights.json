@@ -2,43 +2,43 @@
   "actions": [
     {
       "boxId": "3",
-      "evidence": "340 days listed; 239 days no action; Boosted but still unsold; Needs title/description; Already discounted",
+      "evidence": "341 days listed; 240 days no action; Boosted but still unsold; Needs title/description; Already discounted",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box 3: britannica micropaedia in Garage"
     },
     {
-      "boxId": "UNKNOWN102",
-      "evidence": "638 days listed; 638 days no action; No boost note; Needs title/description",
-      "reason": "Improve title/description before boosting or relisting.",
-      "severity": "high",
-      "title": "Box UNKNOWN102: hdmi transmitter"
-    },
-    {
       "boxId": "593",
-      "evidence": "297 days listed; Boosted but still unsold; Needs title/description; Already discounted",
+      "evidence": "298 days listed; 45 days no action; Boosted but still unsold; Needs title/description; Already discounted",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box 593: 582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo"
     },
     {
+      "boxId": "UNKNOWN102",
+      "evidence": "639 days listed; 639 days no action; No boost note; Needs title/description",
+      "reason": "Improve title/description before boosting or relisting.",
+      "severity": "high",
+      "title": "Box UNKNOWN102: hdmi transmitter"
+    },
+    {
       "boxId": "681",
-      "evidence": "157 days listed; Boosted but still unsold; Needs title/description; Already discounted",
+      "evidence": "158 days listed; 45 days no action; Boosted but still unsold; Needs title/description; Already discounted",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box 681: (loc tent) HAPPYGRILL 5 Pieces PE Rattan Patio Conversation Set, Wicker Chairs with Square Coffee Table, Ottomans & Soft Cushions, Outdoor Furniture Set with Solid Acacia Wood Frame for Porch, Balcony & Poolside"
     },
     {
-      "boxId": "407",
-      "evidence": "492 days listed; 492 days no action; No boost note",
-      "reason": "Refresh listing creative, then test a small boost.",
+      "boxId": "639-2",
+      "evidence": "215 days listed; 45 days no action; Boosted but still unsold; Already discounted",
+      "reason": "Stop repeating the same ad. Change angle, price, and channel.",
       "severity": "high",
-      "title": "Box 407: LLDAILY moccha metal 4 chairs x2 (but dark gold color)"
+      "title": "Box 639-2: 639! COSTWAY Countertop Reverse Osmosis Water Filter, 5-Stage RO + PPC Water Filtration System with UV Light Treatment, 4:1 Pure to Drain Portable Purifier for Home Kitchen, No Installation Required"
     }
   ],
   "cards": [
     {
-      "detail": "9 critical, 26 watch, 133 prep",
+      "detail": "16 critical, 19 watch, 133 prep",
       "label": "Live items",
       "severity": "bad",
       "value": "229"
@@ -56,74 +56,74 @@
       "value": "123"
     },
     {
-      "detail": "95 snapshots today",
+      "detail": "2 snapshots today",
       "label": "Dashboard health",
       "severity": "ok",
       "value": "OK"
     }
   ],
-  "generatedAt": "2026-12-11T23:51:22-05:00",
+  "generatedAt": "2026-12-12T00:21:22-05:00",
   "headline": "Lucy would work box 3 first.",
-  "publishedAt": "2026-12-11T23:51:22-05:00",
+  "publishedAt": "2026-12-12T00:21:22-05:00",
   "schemaVersion": 1,
   "sections": [
     {
       "items": [
         {
           "boxId": "3",
-          "detail": "britannica micropaedia in Garage | Fix listing | score 80 | 340 days listed, 239 days no action, Boosted but still unsold, Needs title/description, Already discounted",
+          "detail": "britannica micropaedia in Garage | Fix listing | score 80 | 341 days listed, 240 days no action, Boosted but still unsold, Needs title/description, Already discounted",
           "label": "Box 3",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
-          "boxId": "UNKNOWN102",
-          "detail": "hdmi transmitter | Fix listing | score 76 | 638 days listed, 638 days no action, No boost note, Needs title/description",
-          "label": "Box UNKNOWN102",
-          "severity": "bad",
-          "value": "Improve title/description before boosting or relisting."
-        },
-        {
           "boxId": "593",
-          "detail": "582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo | Fix listing | score 70 | 297 days listed, Boosted but still unsold, Needs title/description, Already discounted",
+          "detail": "582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo | Fix listing | score 80 | 298 days listed, 45 days no action, Boosted but still unsold, Needs title/description, Already discounted",
           "label": "Box 593",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
+          "boxId": "UNKNOWN102",
+          "detail": "hdmi transmitter | Fix listing | score 76 | 639 days listed, 639 days no action, No boost note, Needs title/description",
+          "label": "Box UNKNOWN102",
+          "severity": "bad",
+          "value": "Improve title/description before boosting or relisting."
+        },
+        {
           "boxId": "681",
-          "detail": "(loc tent) HAPPYGRILL 5 Pieces PE Rattan Patio Conversation Set, Wicker Chairs with Square Coffee Table, Ottomans & Soft Cushions, Outdoor Furniture Set with Solid Acacia Wood Frame for Porch, Balcony & Poolside | Fix listing | score 61 | 157 days listed, Boosted but still unsold, Needs title/description, Already discounted",
+          "detail": "(loc tent) HAPPYGRILL 5 Pieces PE Rattan Patio Conversation Set, Wicker Chairs with Square Coffee Table, Ottomans & Soft Cushions, Outdoor Furniture Set with Solid Acacia Wood Frame for Porch, Balcony & Poolside | Fix listing | score 71 | 158 days listed, 45 days no action, Boosted but still unsold, Needs title/description, Already discounted",
           "label": "Box 681",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
-          "boxId": "407",
-          "detail": "LLDAILY moccha metal 4 chairs x2 (but dark gold color) | Creative refresh | score 60 | 492 days listed, 492 days no action, No boost note",
-          "label": "Box 407",
+          "boxId": "639-2",
+          "detail": "639! COSTWAY Countertop Reverse Osmosis Water Filter, 5-Stage RO + PPC Water Filtration System with UV Light Treatment, 4:1 Pure to Drain Portable Purifier for Home Kitchen, No Installation Required | Channel shift | score 64 | 215 days listed, 45 days no action, Boosted but still unsold, Already discounted",
+          "label": "Box 639-2",
           "severity": "bad",
-          "value": "Refresh listing creative, then test a small boost."
+          "value": "Stop repeating the same ad. Change angle, price, and channel."
         },
         {
-          "boxId": "419",
-          "detail": "table outdoor HPDE x2 | Creative refresh | score 60 | 497 days listed, 497 days no action, No boost note",
-          "label": "Box 419",
+          "boxId": "667",
+          "detail": "NEW Folding Dining Chairs Set of 2 w/ Rattan Back & Padded Seat | Channel shift | score 64 | 196 days listed, 45 days no action, Boosted but still unsold, Already discounted",
+          "label": "Box 667",
           "severity": "bad",
-          "value": "Refresh listing creative, then test a small boost."
+          "value": "Stop repeating the same ad. Change angle, price, and channel."
         },
         {
-          "boxId": "520",
-          "detail": "(1 box) Tangkula Acacia Wood Picnic Table, 4-Person Outdoor Rectangular Table | Creative refresh | score 60 | 359 days listed, 359 days no action, No boost note",
-          "label": "Box 520",
+          "boxId": "860",
+          "detail": "639! COSTWAY Countertop Reverse Osmosis Water Filter, 5-Stage RO + PPC Water Filtration System with UV Light Treatment, 4:1 Pure to Drain Portable Purifier for Home Kitchen, No Installation Required | Channel shift | score 64 | 215 days listed, 45 days no action, Boosted but still unsold, Already discounted",
+          "label": "Box 860",
           "severity": "bad",
-          "value": "Refresh listing creative, then test a small boost."
+          "value": "Stop repeating the same ad. Change angle, price, and channel."
         },
         {
-          "boxId": "546",
-          "detail": "TET Lifepo4 Battery, BCI Group 140R Start and Stop Car Battery | Creative refresh | score 60 | 310 days listed, 310 days no action, No boost note",
-          "label": "Box 546",
+          "boxId": "865",
+          "detail": "639! COSTWAY Countertop Reverse Osmosis Water Filter, 5-Stage RO + PPC Water Filtration System with UV Light Treatment, 4:1 Pure to Drain Portable Purifier for Home Kitchen, No Installation Required | Channel shift | score 64 | 215 days listed, 45 days no action, Boosted but still unsold, Already discounted",
+          "label": "Box 865",
           "severity": "bad",
-          "value": "Refresh listing creative, then test a small boost."
+          "value": "Stop repeating the same ad. Change angle, price, and channel."
         }
       ],
       "summary": "Top live inventory ranked by marketing stage, listing age, price/content readiness, boost signals, and idle time.",
@@ -139,16 +139,16 @@
           "value": "Write a stronger title/description before paying for ads."
         },
         {
-          "boxId": "UNKNOWN102",
-          "detail": "hdmi transmitter",
-          "label": "Box UNKNOWN102",
+          "boxId": "593",
+          "detail": "582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo",
+          "label": "Box 593",
           "severity": "watch",
           "value": "Write a stronger title/description before paying for ads."
         },
         {
-          "boxId": "593",
-          "detail": "582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo",
-          "label": "Box 593",
+          "boxId": "UNKNOWN102",
+          "detail": "hdmi transmitter",
+          "label": "Box UNKNOWN102",
           "severity": "watch",
           "value": "Write a stronger title/description before paying for ads."
         },
@@ -160,18 +160,18 @@
           "value": "Write a stronger title/description before paying for ads."
         },
         {
-          "boxId": "407",
-          "detail": "LLDAILY moccha metal 4 chairs x2 (but dark gold color)",
-          "label": "Box 407",
+          "boxId": "639-2",
+          "detail": "639! COSTWAY Countertop Reverse Osmosis Water Filter, 5-Stage RO + PPC Water Filtration System with UV Light Treatment, 4:1 Pure to Drain Portable Purifier for Home Kitchen, No Installation Required",
+          "label": "Box 639-2",
           "severity": "watch",
-          "value": "Refresh creative, then try a small 3-day boost."
+          "value": "Update listing content or relist; no recent action is recorded."
         },
         {
-          "boxId": "419",
-          "detail": "table outdoor HPDE x2",
-          "label": "Box 419",
+          "boxId": "667",
+          "detail": "NEW Folding Dining Chairs Set of 2 w/ Rattan Back & Padded Seat",
+          "label": "Box 667",
           "severity": "watch",
-          "value": "Refresh creative, then try a small 3-day boost."
+          "value": "Update listing content or relist; no recent action is recorded."
         }
       ],
       "summary": "Small actions likely to improve listing quality or attention before spending more ad money.",
@@ -180,7 +180,7 @@
     {
       "items": [
         {
-          "detail": "95 snapshots reviewed.",
+          "detail": "2 snapshots reviewed.",
           "label": "Health journal",
           "severity": "ok",
           "value": "No dashboard health problems in today's journal."
@@ -221,7 +221,7 @@
     }
   ],
   "source": {
-    "healthDate": "2026-12-11",
+    "healthDate": "2026-12-12",
     "kind": "lucy-analyst",
     "liveCount": 229,
     "publishedBy": "lucy-analyst",
