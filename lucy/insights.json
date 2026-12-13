@@ -38,10 +38,10 @@
   ],
   "cards": [
     {
-      "detail": "19 critical, 16 watch, 135 prep",
+      "detail": "19 critical, 14 watch, 134 prep",
       "label": "Live items",
       "severity": "bad",
-      "value": "232"
+      "value": "225"
     },
     {
       "detail": "Box 3",
@@ -53,18 +53,18 @@
       "detail": "Launch, content, price, and refresh moves Lucy can see now",
       "label": "Quick wins",
       "severity": "watch",
-      "value": "131"
+      "value": "126"
     },
     {
-      "detail": "64 snapshots today",
+      "detail": "66 snapshots today",
       "label": "Dashboard health",
       "severity": "ok",
       "value": "OK"
     }
   ],
-  "generatedAt": "2026-12-13T16:08:06-05:00",
+  "generatedAt": "2026-12-13T16:38:26-05:00",
   "headline": "Lucy would work box 3 first.",
-  "publishedAt": "2026-12-13T16:08:06-05:00",
+  "publishedAt": "2026-12-13T16:38:26-05:00",
   "schemaVersion": 1,
   "sections": [
     {
@@ -180,7 +180,7 @@
     {
       "items": [
         {
-          "detail": "64 snapshots reviewed.",
+          "detail": "66 snapshots reviewed.",
           "label": "Health journal",
           "severity": "ok",
           "value": "No dashboard health problems in today's journal."
@@ -195,13 +195,13 @@
           "detail": "Use this when deciding where to refresh similar live inventory.",
           "label": "Facebook",
           "severity": "ok",
-          "value": "332 sold / $71162"
+          "value": "337 sold / $71632"
         },
         {
           "detail": "Use this when deciding where to refresh similar live inventory.",
           "label": "Craigslist",
           "severity": "ok",
-          "value": "41 sold / $7480"
+          "value": "43 sold / $7610"
         },
         {
           "detail": "Use this when deciding where to refresh similar live inventory.",
@@ -210,10 +210,10 @@
           "value": "17 sold / $2321"
         },
         {
-          "detail": "missingFinalPrice: 11, missingSoldThrough: 4, missingSoldDay: 8",
+          "detail": "missingFinalPrice: 13, missingSoldThrough: 4, missingSoldDay: 8",
           "label": "Sales cleanup",
           "severity": "watch",
-          "value": "23 missing sold fields"
+          "value": "25 missing sold fields"
         }
       ],
       "summary": "Archived rows are used as the learning set for channels, revenue, and cleanup gaps.",
@@ -223,11 +223,11 @@
   "source": {
     "healthDate": "2026-12-13",
     "kind": "lucy-analyst",
-    "liveCount": 232,
+    "liveCount": 225,
     "publishedBy": "lucy-analyst",
     "rowCount": 632,
-    "soldCount": 400
+    "soldCount": 407
   },
   "status": "bad",
-  "summary": "232 live items across Apparel: 101, HVAC: 16, Units: 115. 131 quick wins. dashboard health: all ok."
+  "summary": "225 live items across Apparel: 101, HVAC: 15, Units: 109. 126 quick wins. dashboard health: all ok."
 }
