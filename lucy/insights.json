@@ -2,35 +2,35 @@
   "actions": [
     {
       "boxId": "3",
-      "evidence": "342 days listed; 241 days no action; Boosted but still unsold; Needs title/description; Already discounted",
+      "evidence": "343 days listed; 242 days no action; Boosted but still unsold; Needs title/description; Already discounted",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box 3: britannica micropaedia in Garage"
     },
     {
       "boxId": "593",
-      "evidence": "299 days listed; 46 days no action; Boosted but still unsold; Needs title/description; Already discounted",
+      "evidence": "300 days listed; 47 days no action; Boosted but still unsold; Needs title/description; Already discounted",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box 593: 582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo"
     },
     {
       "boxId": "UNKNOWN102",
-      "evidence": "640 days listed; 640 days no action; No boost note; Needs title/description",
+      "evidence": "641 days listed; 641 days no action; No boost note; Needs title/description",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box UNKNOWN102: hdmi transmitter"
     },
     {
       "boxId": "681",
-      "evidence": "159 days listed; 46 days no action; Boosted but still unsold; Needs title/description; Already discounted",
+      "evidence": "160 days listed; 47 days no action; Boosted but still unsold; Needs title/description; Already discounted",
       "reason": "Improve title/description before boosting or relisting.",
       "severity": "high",
       "title": "Box 681: (loc tent) HAPPYGRILL 5 Pieces PE Rattan Patio Conversation Set, Wicker Chairs with Square Coffee Table, Ottomans & Soft Cushions, Outdoor Furniture Set with Solid Acacia Wood Frame for Porch, Balcony & Poolside"
     },
     {
       "boxId": "639-2",
-      "evidence": "216 days listed; 46 days no action; Boosted but still unsold; Already discounted",
+      "evidence": "217 days listed; 47 days no action; Boosted but still unsold; Already discounted",
       "reason": "Stop repeating the same ad. Change angle, price, and channel.",
       "severity": "high",
       "title": "Box 639-2: 639! COSTWAY Countertop Reverse Osmosis Water Filter, 5-Stage RO + PPC Water Filtration System with UV Light Treatment, 4:1 Pure to Drain Portable Purifier for Home Kitchen, No Installation Required"
@@ -38,7 +38,7 @@
   ],
   "cards": [
     {
-      "detail": "19 critical, 14 watch, 134 prep",
+      "detail": "21 critical, 13 watch, 134 prep",
       "label": "Live items",
       "severity": "bad",
       "value": "224"
@@ -53,74 +53,74 @@
       "detail": "Launch, content, price, and refresh moves Lucy can see now",
       "label": "Quick wins",
       "severity": "watch",
-      "value": "126"
+      "value": "127"
     },
     {
-      "detail": "94 snapshots today",
+      "detail": "1 snapshots today",
       "label": "Dashboard health",
       "severity": "ok",
       "value": "OK"
     }
   ],
-  "generatedAt": "2026-12-13T23:42:28-05:00",
+  "generatedAt": "2026-12-14T00:12:42-05:00",
   "headline": "Lucy would work box 3 first.",
-  "publishedAt": "2026-12-13T23:42:29-05:00",
+  "publishedAt": "2026-12-14T00:12:42-05:00",
   "schemaVersion": 1,
   "sections": [
     {
       "items": [
         {
           "boxId": "3",
-          "detail": "britannica micropaedia in Garage | Fix listing | score 80 | 342 days listed, 241 days no action, Boosted but still unsold, Needs title/description, Already discounted",
+          "detail": "britannica micropaedia in Garage | Fix listing | score 80 | 343 days listed, 242 days no action, Boosted but still unsold, Needs title/description, Already discounted",
           "label": "Box 3",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
           "boxId": "593",
-          "detail": "582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo | Fix listing | score 80 | 299 days listed, 46 days no action, Boosted but still unsold, Needs title/description, Already discounted",
+          "detail": "582 HAS 3 (594 - SOLD! 593, 582) GYMAX 2-Person Camping Cot Tent, Foldable Off-Ground Cot Bed Combo | Fix listing | score 80 | 300 days listed, 47 days no action, Boosted but still unsold, Needs title/description, Already discounted",
           "label": "Box 593",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
           "boxId": "UNKNOWN102",
-          "detail": "hdmi transmitter | Fix listing | score 76 | 640 days listed, 640 days no action, No boost note, Needs title/description",
+          "detail": "hdmi transmitter | Fix listing | score 76 | 641 days listed, 641 days no action, No boost note, Needs title/description",
           "label": "Box UNKNOWN102",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
           "boxId": "681",
-          "detail": "(loc tent) HAPPYGRILL 5 Pieces PE Rattan Patio Conversation Set, Wicker Chairs with Square Coffee Table, Ottomans & Soft Cushions, Outdoor Furniture Set with Solid Acacia Wood Frame for Porch, Balcony & Poolside | Fix listing | score 71 | 159 days listed, 46 days no action, Boosted but still unsold, Needs title/description, Already discounted",
+          "detail": "(loc tent) HAPPYGRILL 5 Pieces PE Rattan Patio Conversation Set, Wicker Chairs with Square Coffee Table, Ottomans & Soft Cushions, Outdoor Furniture Set with Solid Acacia Wood Frame for Porch, Balcony & Poolside | Fix listing | score 71 | 160 days listed, 47 days no action, Boosted but still unsold, Needs title/description, Already discounted",
           "label": "Box 681",
           "severity": "bad",
           "value": "Improve title/description before boosting or relisting."
         },
         {
           "boxId": "639-2",
-          "detail": "639! COSTWAY Countertop Reverse Osmosis Water Filter, 5-Stage RO + PPC Water Filtration System with UV Light Treatment, 4:1 Pure to Drain Portable Purifier for Home Kitchen, No Installation Required | Channel shift | score 64 | 216 days listed, 46 days no action, Boosted but still unsold, Already discounted",
+          "detail": "639! COSTWAY Countertop Reverse Osmosis Water Filter, 5-Stage RO + PPC Water Filtration System with UV Light Treatment, 4:1 Pure to Drain Portable Purifier for Home Kitchen, No Installation Required | Channel shift | score 64 | 217 days listed, 47 days no action, Boosted but still unsold, Already discounted",
           "label": "Box 639-2",
           "severity": "bad",
           "value": "Stop repeating the same ad. Change angle, price, and channel."
         },
         {
           "boxId": "658",
-          "detail": "67\" Outdoor Dining Table for 6 \u2013 HDPE Patio Table with Umbrella Hole, Wood-Look Top, Weatherproof | Channel shift | score 64 | 241 days listed, 45 days no action, Boosted but still unsold, Already discounted",
+          "detail": "67\" Outdoor Dining Table for 6 \u2013 HDPE Patio Table with Umbrella Hole, Wood-Look Top, Weatherproof | Channel shift | score 64 | 242 days listed, 46 days no action, Boosted but still unsold, Already discounted",
           "label": "Box 658",
           "severity": "bad",
           "value": "Stop repeating the same ad. Change angle, price, and channel."
         },
         {
           "boxId": "667",
-          "detail": "NEW Folding Dining Chairs Set of 2 w/ Rattan Back & Padded Seat | Channel shift | score 64 | 197 days listed, 46 days no action, Boosted but still unsold, Already discounted",
+          "detail": "NEW Folding Dining Chairs Set of 2 w/ Rattan Back & Padded Seat | Channel shift | score 64 | 198 days listed, 47 days no action, Boosted but still unsold, Already discounted",
           "label": "Box 667",
           "severity": "bad",
           "value": "Stop repeating the same ad. Change angle, price, and channel."
         },
         {
           "boxId": "860",
-          "detail": "639! COSTWAY Countertop Reverse Osmosis Water Filter, 5-Stage RO + PPC Water Filtration System with UV Light Treatment, 4:1 Pure to Drain Portable Purifier for Home Kitchen, No Installation Required | Channel shift | score 64 | 216 days listed, 46 days no action, Boosted but still unsold, Already discounted",
+          "detail": "639! COSTWAY Countertop Reverse Osmosis Water Filter, 5-Stage RO + PPC Water Filtration System with UV Light Treatment, 4:1 Pure to Drain Portable Purifier for Home Kitchen, No Installation Required | Channel shift | score 64 | 217 days listed, 47 days no action, Boosted but still unsold, Already discounted",
           "label": "Box 860",
           "severity": "bad",
           "value": "Stop repeating the same ad. Change angle, price, and channel."
@@ -180,7 +180,7 @@
     {
       "items": [
         {
-          "detail": "94 snapshots reviewed.",
+          "detail": "1 snapshots reviewed.",
           "label": "Health journal",
           "severity": "ok",
           "value": "No dashboard health problems in today's journal."
@@ -221,7 +221,7 @@
     }
   ],
   "source": {
-    "healthDate": "2026-12-13",
+    "healthDate": "2026-12-14",
     "kind": "lucy-analyst",
     "liveCount": 224,
     "publishedBy": "lucy-analyst",
@@ -229,5 +229,5 @@
     "soldCount": 409
   },
   "status": "bad",
-  "summary": "224 live items across Apparel: 101, HVAC: 15, Units: 108. 126 quick wins. dashboard health: all ok."
+  "summary": "224 live items across Apparel: 101, HVAC: 15, Units: 108. 127 quick wins. dashboard health: all ok."
 }
