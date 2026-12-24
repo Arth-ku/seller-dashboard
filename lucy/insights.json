@@ -53,18 +53,18 @@
       "detail": "Launch, content, price, and refresh moves Lucy can see now",
       "label": "Quick wins",
       "severity": "watch",
-      "value": "152"
+      "value": "151"
     },
     {
-      "detail": "60 snapshots today",
+      "detail": "62 snapshots today",
       "label": "Dashboard health",
       "severity": "ok",
       "value": "OK"
     }
   ],
-  "generatedAt": "2026-12-24T15:06:46-05:00",
+  "generatedAt": "2026-12-24T15:36:58-05:00",
   "headline": "Lucy would work box 3 first.",
-  "publishedAt": "2026-12-24T15:06:46-05:00",
+  "publishedAt": "2026-12-24T15:36:58-05:00",
   "schemaVersion": 1,
   "sections": [
     {
@@ -180,7 +180,7 @@
     {
       "items": [
         {
-          "detail": "60 snapshots reviewed.",
+          "detail": "62 snapshots reviewed.",
           "label": "Health journal",
           "severity": "ok",
           "value": "No dashboard health problems in today's journal."
@@ -229,5 +229,5 @@
     "soldCount": 413
   },
   "status": "bad",
-  "summary": "224 live items across Apparel: 101, HVAC: 15, Units: 108. 152 quick wins. dashboard health: all ok."
+  "summary": "224 live items across Apparel: 101, HVAC: 15, Units: 108. 151 quick wins. dashboard health: all ok."
 }
